@@ -42,7 +42,7 @@ Vrací poslední MQTT data.
 ### `/api/qr` (GET)
 Generuje QR kód pro sdílení konkrétního uzlu.  
 Parametry:  
-- `id` (string)
+- `id` (HEX identifikátor uzlu)
 
 ---
 

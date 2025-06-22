@@ -1,5 +1,3 @@
-# API Dokumentace
-
 Tato API vrstva poskytuje několik REST endpointů (vše vrací JSON, pokud není uvedeno jinak):
 
 ---

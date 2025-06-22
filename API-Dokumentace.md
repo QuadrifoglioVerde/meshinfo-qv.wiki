@@ -3,12 +3,12 @@ Tato API vrstva poskytuje několik REST endpointů (vše vrací JSON, pokud nen�
 ---
 
 ### `/api/node_activity` (GET)
-Vrací informace o aktivitě uzlů v síti.
+Vrací informace o aktivitě uzlů v síti za posledních 15sec.
 
 ---
 
 ### `/api/chat` (GET)
-Vrací historické chatové zprávy (datum vytvoření, odesílatel, text atd.).
+Vrací zprávy chatu (datum vytvoření, odesílatel, text atd.).
 
 ---
 
@@ -35,12 +35,12 @@ Parametry:
 ---
 
 ### `/api/logs` (GET)
-Vrací logy uložené v databázi.
+Vrací poslední MQTT data.
 
 ---
 
 ### `/api/qr` (GET)
-Generuje QR kód pro nastavení konkrétního uzlu.  
+Generuje QR kód pro sdílení konkrétního uzlu.  
 Parametry:  
 - `id` (string)
 

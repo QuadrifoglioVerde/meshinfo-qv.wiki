@@ -13,14 +13,14 @@ Vrací zprávy chatu (datum vytvoření, odesílatel, text atd.).
 ---
 
 ### `/api/terrain` (GET)
-Generuje výškový profil mezi zadanými souřadnicemi. (pouze CZ a blízké okolí)
+Generuje výškový profil mezi zadanými souřadnicemi. (pouze CZ a blízké okolí)  
 Parametry:  
 - `from_lat`, `from_lon`, `to_lat`, `to_lon` (float)
 
 ---
 
 ### `/api/highest_point` (GET)
-Hledá nejvyšší bod v daném okolí. (pouze CZ a blízké okolí)
+Hledá nejvyšší bod v daném okolí. (pouze CZ a blízké okolí)  
 Parametry:  
 - `lat`, `lon` (float)  
 - `perimeter` (volitelné, výchozí 5000, vzdálenost v metrech)
@@ -28,7 +28,7 @@ Parametry:
 ---
 
 ### `/api/elevation` (GET)
-Nadmořská výška na zadaných souřadnicích. (pouze CZ a blízké okolí)
+Nadmořská výška na zadaných souřadnicích. (pouze CZ a blízké okolí)  
 Parametry:  
 - `lat`, `lon` (float)
 

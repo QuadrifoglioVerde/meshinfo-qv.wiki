@@ -47,7 +47,7 @@ Parametry:
 ---
 
 ### `/api/los_grid` (GET)
-Vypočítá viditelnost (line-of-sight) kolem místa s daným poloměrem. (pouze CZ a blízké okolí)
+Vypočítá viditelnost (line-of-sight) kolem místa s daným poloměrem. (pouze CZ a blízké okolí)  
 Parametry:  
 - `lat`, `lon` (float)  
 - `perimeter` (float, v metrech)

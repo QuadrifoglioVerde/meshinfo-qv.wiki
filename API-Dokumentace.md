@@ -1,4 +1,5 @@
-Tato API vrstva poskytuje několik REST endpointů (vše vrací JSON, pokud není uvedeno jinak):
+Tato API vrstva poskytuje několik REST endpointů (vše vrací JSON, pokud není uvedeno jinak):  
+Funkce terénu funguje pouze v rámci CZ a okolí!
 
 ---
 
@@ -13,14 +14,14 @@ Vrací zprávy chatu (datum vytvoření, odesílatel, text atd.).
 ---
 
 ### `/api/terrain` (GET)
-Generuje výškový profil mezi zadanými souřadnicemi. (pouze CZ a blízké okolí)  
+Generuje výškový profil mezi zadanými souřadnicemi.  
 Parametry:  
 - `from_lat`, `from_lon`, `to_lat`, `to_lon` (float)
 
 ---
 
 ### `/api/highest_point` (GET)
-Hledá nejvyšší bod v daném okolí. (pouze CZ a blízké okolí)  
+Hledá nejvyšší bod v daném okolí.  
 Parametry:  
 - `lat`, `lon` (float)  
 - `perimeter` (volitelné, výchozí 5000, vzdálenost v metrech)
@@ -28,7 +29,7 @@ Parametry:
 ---
 
 ### `/api/elevation` (GET)
-Nadmořská výška na zadaných souřadnicích. (pouze CZ a blízké okolí)  
+Nadmořská výška na zadaných souřadnicích.  
 Parametry:  
 - `lat`, `lon` (float)
 
@@ -47,7 +48,7 @@ Parametry:
 ---
 
 ### `/api/los_grid` (GET)
-Vypočítá viditelnost (line-of-sight) kolem místa s daným poloměrem. (pouze CZ a blízké okolí)  
+Vypočítá viditelnost (line-of-sight) kolem místa s daným poloměrem.  
 Parametry:  
 - `lat`, `lon` (float)  
 - `perimeter` (float, v metrech)

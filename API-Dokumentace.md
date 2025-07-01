@@ -61,3 +61,12 @@ Parametry:
 - `id` (HEX identifikátor uzlu)
 
 ---
+
+### `/api/relay_points` (GET)
+Vrací možné relay body na trase, pro překlenutí kopců atp.  
+Parametry:  
+- `from_lat`, `from_lon`, `to_lat`, `to_lon` (float)
+- `max_relays`
+- `deviation_percent`
+
+---

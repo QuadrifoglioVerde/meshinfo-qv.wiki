@@ -58,7 +58,7 @@ Parametry:
 ### `/api/node_detail` (GET)
 Vrací podrobné informace o konkrétním uzlu.  
 Parametry:  
-- `id` (HEX identifikátor uzlu)
+- `id` (HEX nebo INT identifikátor uzlu)
 
 ---
 
@@ -68,5 +68,30 @@ Parametry:
 - `from_lat`, `from_lon`, `to_lat`, `to_lon` (float)
 - `max_relays`
 - `deviation_percent`
+
+---
+
+### `/api/node_history` (GET)
+Vrací historii polohy.  
+Parametry:  
+- `id` (HEX nebo INT identifikátor uzlu)
+
+---
+
+### `/api/snr_history` (GET)
+Vrací historii polohy.  
+Parametry:  
+- `id` (HEX nebo INT identifikátor uzlu)
+- `days` (požadovaný počet dnů)
+
+---
+
+### `/api/telemetry` (GET)
+Vrací historii telemetrie v časovém rozsahu  
+Parametry:  
+- `id` (HEX nebo INT identifikátor uzlu)
+- `type` (jedna z voleb: node, env, rad)
+- `from` (TimeStamp OD)
+- `to` (TimeStamp DO)
 
 ---
